@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets & local configs
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Model weights, datasets & large offline bundles
+models/
+weights/
+checkpoints/
+datasets/
+offline_bundle/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.om
+*.tar
+*.tar.gz
+*.tgz
+*.whl
+
+# Benchmark & runtime logs
+logs/
+*.log
+npu_profile/
+outputs/
+wandb/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
